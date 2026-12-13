@@ -8,7 +8,7 @@ et guide du partage de connexion.
 
 Le site en ligne :
 
-- Heroku : <https://fluxa-app-ded0024c2b45.herokuapp.com/>
+- Heroku : <https://fluxa-app-4o3z.onrender.com/>
 - GitHub Pages : <https://maxlestage.github.io/FLUXA/>
 
 ## L'app iOS (`ios/`)

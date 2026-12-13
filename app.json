@@ -1,8 +1,8 @@
 {
   "name": "FLUXA",
   "description": "Le site de présentation de FLUXA, le moniteur de connexion pour iPhone, écrit en Rust avec Paquets.",
-  "website": "https://fluxa-app-ded0024c2b45.herokuapp.com/",
-  "logo": "https://fluxa-app-ded0024c2b45.herokuapp.com/favicon.svg",
+  "website": "https://fluxa-app-4o3z.onrender.com/",
+  "logo": "https://fluxa-app-4o3z.onrender.com/favicon.svg",
   "keywords": [
     "rust",
     "paquets",
